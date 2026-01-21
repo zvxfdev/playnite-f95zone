@@ -1,9 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
-using System.IO;
 
 namespace F95ZoneMetadataProvider
 {
@@ -21,6 +20,11 @@ namespace F95ZoneMetadataProvider
             return settings;
         }
 
+        /// <summary>
+        /// Login button click handler.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void ButtonBase_OnClick(object sender, RoutedEventArgs e)
         {
             var settings = GetSettings();
@@ -29,7 +33,7 @@ namespace F95ZoneMetadataProvider
 
         private void TextBoxBase_OnTextChanged(object sender, TextChangedEventArgs args)
         {
-            if (sender is not TextBox textBox) throw new NotImplementedException();
+            if (sender is not TextBox textBox) throw new Exception("TextBox change event was not passed a textbox argument! Class of the passed sender: " + sender.GetType().Name);
 
             var text = textBox.Text;
             if (string.IsNullOrWhiteSpace(text))

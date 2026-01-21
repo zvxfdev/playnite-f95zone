@@ -1,10 +1,10 @@
 ﻿Id: F95ZoneMetadata
 Name: F95zone Metadata Provider
-Author: erri120 & brxn
-Version: 2.5.9
+Author: erri120 & brxn & Pineapple
+Version: 4.1.1
 Module: F95ZoneMetadataProvider.dll
 Type: MetadataProvider
 Icon: icon.png
 Links:
     - Name: GitHub
-      Url: https://github.com/zvxfdev/playnite-f95zone/
+      Url: https://github.com/PineappleTwilight/playnite-f95zone
